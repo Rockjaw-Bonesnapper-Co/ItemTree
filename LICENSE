@@ -37,13 +37,32 @@ OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWA
 Third party material
 --------------------
 
-Data/generated/EraSources.lua. That one file is compiled from the CMaNGOS Classic content database
-(github.com/cmangos/classic-db), which is licensed under the GNU General Public License version 3,
-so that file alone is distributed under GPL-3.0 rather than the terms above. It also reads two
-files of pfQuest's vanilla database (github.com/shagu/pfQuest, MIT licensed) for the area id and
-nothing else. The full GPL-3.0 text is in LICENSES/GPL-3.0.txt and CMaNGOS's own copyright notice
-is in LICENSES/cmangos-COPYRIGHT.md. The source it is compiled from, and the script that compiles
-it, are at https://github.com/Rockjaw-Bonesnapper-Co/itemtree-era-sources.
+ItemTree_Data/Data/generated/EraSources.lua and ItemTree_Data/Data/generated/BossLoot.lua (in
+the ItemTree_Data folder, which a release ships beside ItemTree). These two files are compiled from
+the CMaNGOS Classic content database (github.com/cmangos/classic-db), which is licensed under the
+GNU General Public License version 3, and hold data derived from it alone, so these two files alone
+are distributed under GPL-3.0 rather than the terms above. The files beside them that the addon
+joins them to, ItemTree_Data/Data/generated/EraPlaces.lua and
+ItemTree_Data/Data/generated/BossLootIndex.lua, hold ItemTree's own data (the zone names, maps,
+pins and sides, and the places and their bosses) and fall under the terms above. Both also read pfQuest's vanilla database (github.com/shagu/pfQuest,
+MIT licensed) for area ids and nothing else. The full GPL-3.0 text is in LICENSES/GPL-3.0.txt and
+CMaNGOS's own copyright notice is in LICENSES/cmangos-COPYRIGHT.md. The source they are compiled
+from, and the scripts that compile them, are at
+https://github.com/Rockjaw-Bonesnapper-Co/itemtree-era-sources.
+
+ItemTree_Data/Data/generated/OpenSources.lua (in the same ItemTree_Data folder). This file is
+compiled from one pinned commit of QuestieDB (github.com/Questie/QuestieDB), the Questie project's
+quest database, which is licensed under the GNU General Public License version 3, and holds data
+derived from it alone (ids and numbers), so this file alone is distributed under GPL-3.0 rather
+than the terms above. QuestieDB's own LICENSE.md and gpl-3.0.md are in LICENSES/questiedb-LICENSE.md
+and LICENSES/questiedb-gpl-3.0.md, and Questie's LICENSE.md, to which QuestieDB's defers for the
+content it imported from Questie, is in LICENSES/questie-LICENSE.md. As those files say, that
+content stays under Questie's own licensing, where in doubt its historic content is to be
+considered all rights reserved, and the GPL does not extend to the Questie name and logo.
+QuestieDB's Classic base derives from the CMaNGOS Classic content database, whose notice is in
+LICENSES/cmangos-COPYRIGHT.md. The full GPL-3.0 text is in LICENSES/GPL-3.0.txt. The source it is
+compiled from, and the scripts that compile it, are at
+https://github.com/Rockjaw-Bonesnapper-Co/itemtree-open-sources.
 
 Libs/LibStub. Placed in the public domain by its authors, as its own file header says. Not
 committed to this repository; a packaged release embeds it.
